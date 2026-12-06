@@ -4,7 +4,7 @@
 > **Data:** 2026-12-06
 > **Contexto fornecido:** `@B_relatorio_assistente_v3.md`
 > **Participantes:** a aluna, que responde e decide, e o Claude, que pergunta e recomenda.
-> **Rodadas:** 6 rodadas de decisão (12 perguntas) e 1 rodada de confirmação final.
+> **Rodadas:** 7 rodadas de decisão (14 perguntas) e 1 rodada de confirmação. As Rodadas 1–6 vieram antes da confirmação; a Rodada 7 continuou a sessão com novos eixos (persona e prioridade entre os fail points críticos), como o tutorial prevê.
 >
 > **Nota de anonimização:** a sessão não menciona nenhum servidor ou atendente real por nome.
 
@@ -302,3 +302,60 @@ A árvore de decisões está fechada: não há pergunta pendente.
 ### Claude
 
 Entendimento confirmado. Gerando o `C_grill_transcript.md` (este arquivo) e o `C_blueprint_asis.md`.
+
+---
+
+## Rodada 7 — Continuação com novos eixos: persona de referência e prioridade entre os críticos
+
+### Aluna
+
+> sim, pode começar a Rodada 7
+
+### Claude
+
+Desta vez, responda cada pergunta com **uma ou duas frases de justificativa** (o "porquê"), não só "sim".
+
+❓ **Q13 — Qual persona deve guiar a leitura do blueprint?** As seis rodadas anteriores trataram o cidadão como "médio". Mas, como o v3 registra, a mesma jornada dói de formas diferentes conforme quem liga. Opções:
+
+- **(A) Trabalhador de baixo letramento digital.** Não consegue usar o app ou o gov.br (F14), depende só do telefone e repete ligações. É quem sofre mais com F2 (menu DTMF), F3 (resposta genérica) e F8 (recontato). É provavelmente o perfil mais numeroso entre quem liga para o 0800.
+- **(B) Pessoa com deficiência auditiva ou de fala.** Não consegue usar a URA por voz e, segundo o v3, o único caminho acessível confirmado é presencial (F12). É a exclusão mais radical: para essa pessoa, a jornada sequer começa no telefone.
+- **(C) Trabalhador com pendência no S-2299, por erro do empregador (F16).** Liga porque o benefício travou por um problema que ele não criou e não consegue corrigir. É quem mais roda o "jogo de empurra" (F7) e mais precisa saber o motivo do bloqueio (F6).
+
+➡️ **Recomendo (A) como persona principal, com (B) e (C) como personas de contraste.** A (A) cobre o maior número de fail points e de pessoas. A (B) e a (C) aparecem numa nota do blueprint, mostrando onde a jornada delas diverge.
+
+❓ **Q14 — Entre os quatro críticos (F2, F6, F7, F12), qual é o mais grave para o cidadão no AS-IS?** A pergunta não é "qual consertar primeiro", que seria redesenho (To-Be). É qual causa mais dano hoje, para ordenar a leitura do blueprint. Opções:
+
+- **(A) F7, o "jogo de empurra" 0800 ↔ 158.** Multiplica o esforço do cidadão, que vira o próprio handoff entre órgãos, e alimenta o recontato (F8) e o efeito represa (F13). É estrutural: nasce na Linha de Interação Interna.
+- **(B) F6, o bloqueio sem motivo.** Sem saber o "porquê", o cidadão não sabe a quem recorrer. É a causa imediata do F7.
+- **(C) F2, o menu DTMF.** Atinge 100% das ligações; é a porta de entrada.
+- **(D) F12, a acessibilidade.** Atinge menos gente, mas exclui por completo.
+
+➡️ **Recomendo (A), F7.** A ordem de leitura sugerida no blueprint seria **F7 → F6 → F2 → F12**.
+
+### Aluna
+
+> q13 opto pela A, q14 vamos com a opão A
+
+### Claude
+
+Registrei as duas escolhas. Antes de salvar, peço **uma ou duas frases de "porquê"** em cada uma, porque o transcript precisa registrar a sua justificativa real. Por exemplo: o que você observou sobre quem mais liga para o 0800, e por que o empurrão entre Caixa e MTE causa mais dano que o bloqueio sem motivo ou o menu DTMF.
+
+### Aluna
+
+> Q13 opto pela opção A porque sabemos que quem mais utiliza o 0800 são as pessoas mais simples com baixo letramento digital. Os que tem ja uma familiaridade com o digital maior ja buscam a opcao digital como a 1a opcao
+
+### Claude
+
+A justificativa é coerente com a pesquisa: o v3 registra que quem esbarra no login do gov.br migra para o telefone (F14). Falta a **Q14**: por que o F7 é o mais grave para o cidadão hoje, mais que F6, F2 ou F12?
+
+### Aluna
+
+> Q14 a opção A. O empurrão entre a empresa CAIXA e o MTE é muito desgastante para o usuário, causando um dano superior ao que seria um bloqueio sem motivo ou o menu DTMF
+
+### Claude (registro da decisão)
+
+**Fechado na Rodada 7.**
+- **Persona de referência (Q13):** trabalhador de **baixo letramento digital**. Justificativa da aluna: quem mais usa o 0800 são as pessoas mais simples, com baixo letramento digital, e quem tem familiaridade com o digital busca primeiro a opção digital. A pessoa com deficiência auditiva ou de fala (F12) e o trabalhador com pendência no S-2299 (F16) entram como **personas de contraste**.
+- **Prioridade entre os críticos (Q14):** o **F7, "jogo de empurra" Caixa ↔ MTE**, é o mais grave. Justificativa da aluna: o empurrão entre Caixa e MTE é muito desgastante para o usuário e causa dano superior ao bloqueio sem motivo (F6) e ao menu DTMF (F2). A ordem de leitura do blueprint fica **F7 → F6 → F2 → F12**.
+
+As duas decisões serão incorporadas ao `C_blueprint_asis.md` (persona de referência e ordem de leitura dos críticos) sem alterar as camadas, as linhas nem a lista de fail points já confirmadas.

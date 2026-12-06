@@ -19,7 +19,7 @@
 - [B_relatorio_assistente_v3.md](B_relatorio_assistente_v3.md) — versão final do assistente 1 após a audit_v2
 
 ### Parte C — Service Blueprint AS-IS via `/grill-me`
-- [C_grill_transcript.md](C_grill_transcript.md) — transcript integral da sessão `/grill-me` (6 rodadas + confirmação)
+- [C_grill_transcript.md](C_grill_transcript.md) — transcript integral da sessão `/grill-me` (7 rodadas + confirmação)
 - [C_blueprint_asis.md](C_blueprint_asis.md) — Service Blueprint **AS-IS** elaborado conceitualmente (camadas + linhas + fail points)
 
 ### Parte D — Diagrama

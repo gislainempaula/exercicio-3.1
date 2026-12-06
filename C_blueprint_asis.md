@@ -4,7 +4,7 @@
 > **Canal principal:** URA da Caixa, 0800 726 0207. **Canal de transbordo:** Central Alô Trabalho 158, do MTE.
 > **Órgãos:** Caixa (agente pagador; opera o 0800), MTE (gestor; opera o 158; alçada sobre habilitação e bloqueio B6) e Dataprev (processamento).
 > **Metodologia:** Service Blueprint de Shostack. Cinco camadas e três linhas divisórias.
-> **Fontes:** decisões tomadas na sessão `/grill-me` (`C_grill_transcript.md`, Rodadas 1–6, Q1–Q12) sobre a pesquisa `B_relatorio_assistente_v3.md`.
+> **Fontes:** decisões tomadas na sessão `/grill-me` (`C_grill_transcript.md`, Rodadas 1–7, Q1–Q14) sobre a pesquisa `B_relatorio_assistente_v3.md`.
 > **Escopo:** somente o estado atual (AS-IS), sem nenhuma proposta de redesenho.
 >
 > **Convenções:**
@@ -63,13 +63,25 @@
 
 O **F16** fica à parte: não é falha da URA, mas explica por que o cidadão liga.
 
-## 4. Leitura do blueprint (o que ele torna visível)
+## 4. Persona de referência e ordem de leitura dos críticos (Rodada 7)
+
+**Persona principal (Q13):** trabalhador dispensado sem justa causa, com **baixo letramento digital**. Depende do telefone porque não consegue usar o app ou o gov.br (F14), e é quem mais sofre com F2, F3 e F8. A escolha segue o argumento da aluna: quem mais usa o 0800 são as pessoas mais simples, com baixo letramento digital; quem tem familiaridade com o digital busca primeiro a opção digital.
+
+| Persona | Papel na leitura | Onde a jornada dela diverge |
+|---|---|---|
+| **Baixo letramento digital** | Principal | Percorre todas as 8 etapas; desiste do app na etapa 0 e volta ao 0800 a cada recontato (F14 → F8) |
+| Pessoa com deficiência auditiva ou de fala | Contraste | A jornada sequer começa no telefone: trava nas etapas 1–2 (F12) e só tem rota acessível presencial |
+| Trabalhador com pendência no S-2299 | Contraste | Liga por um erro que não criou (F16) e é quem mais roda o loop das etapas 5 → 6 → 7 (F6, F7) |
+
+**Ordem de leitura dos fail points críticos (Q14):** **F7 → F6 → F2 → F12.** O F7 ("jogo de empurra" Caixa ↔ MTE) vem primeiro porque, segundo a decisão da aluna, o empurrão entre os órgãos é muito desgastante para o usuário e causa dano superior ao bloqueio sem motivo (F6) e ao menu DTMF (F2). A ordem é de **gravidade no AS-IS**, não de prioridade de correção.
+
+## 5. Leitura do blueprint (o que ele torna visível)
 
 1. **Quem atende não decide, e quem decide não atende.** Acima da Linha de Interação Interna, a Caixa só lê os dados. Abaixo dela, o MTE e o Judiciário decidem. Os contratos MTE–Caixa remuneram o pagamento, não a resolução de dúvidas.
 2. **O cidadão faz o papel do *handoff* que não existe.** A célula de backstage da etapa 6 está vazia, e a ação "liga ele mesmo para o 158" ocupa esse lugar na camada de ações do cidadão.
 3. **Duas linhas ficam "vazias" em pontos-chave.** O frontstage da etapa 4 não tem ninguém, e o backstage da etapa 6 não faz nada. O cidadão ainda sai sem nada por escrito, só com o protocolo falado.
 
-## 5. Lacunas que afetam o blueprint
+## 6. Lacunas que afetam o blueprint
 
 - Árvore DTMF exata do 0800 e do 158.
 - Taxa de abandono e SLA.
@@ -81,7 +93,7 @@ O **F16** fica à parte: não é falha da URA, mas explica por que o cidadão li
 
 Fechar essas lacunas exige entrevista com servidores ou pedido via Lei de Acesso à Informação.
 
-## 6. Rastreabilidade com o transcript
+## 7. Rastreabilidade com o transcript
 
 | Elemento do blueprint | Decidido em |
 |---|---|
@@ -91,3 +103,4 @@ Fechar essas lacunas exige entrevista com servidores ou pedido via Lei de Acesso
 | Backstage; Linha de Visibilidade entre o "que" e o "porquê" | Rodada 4 (Q7, Q8) |
 | Processos de suporte; Linha de Interação Interna técnica, de alçada e de contrato | Rodada 5 (Q9, Q10) |
 | 16 fail points; críticos F2, F6, F7, F12; F16 como causa-raiz | Rodada 6 (Q11, Q12) |
+| Persona de referência (baixo letramento digital) e personas de contraste; ordem de leitura F7 → F6 → F2 → F12 | Rodada 7 (Q13, Q14) |
