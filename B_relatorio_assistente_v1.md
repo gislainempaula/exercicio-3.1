@@ -2,8 +2,8 @@
 
 > **Assistente 1:** Claude (Anthropic), via Claude Code, com busca na web.
 > **Data:** 2026-12-06.
-> **Prompt executado:** `apoio/prompt_pesquisa_3.1.md`, gerado a partir de `A_meta_prompt.md`.
-> **Insumos de contexto:** `apoio/2.1_C_mapa_atores.md` e `apoio/2.1_B_relatorio_assistente_v3.md`.
+> **Prompt executado:** prompt de pesquisa gerado a partir de `A_meta_prompt.md` (etapa 1 do meta-prompt).
+> **Insumos de contexto:** mapa de atores (`C_mapa_atores.md`) e relatório final (`B_relatorio_assistente_v3.md`) do exercício 2.1.
 >
 > **Rótulos usados:** **[fato]** tem fonte listada na seção 9; **[inferência]** é dedução sem fonte direta; **[lacuna]** depende de dado não público ou de entrevista com servidores.
 >

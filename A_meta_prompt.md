@@ -1,6 +1,6 @@
 # A — Meta-prompt: Service Blueprint AS-IS do atendimento telefônico ao Seguro-Desemprego
 
-> Usado no **assistente 1** com Deep Research ativado. Insumos de contexto do exercício 2.1, copiados para `apoio/`: o mapa de atores (`apoio/2.1_C_mapa_atores.md`) e o relatório final (`apoio/2.1_B_relatorio_assistente_v3.md`). Use-os como ponto de partida, mas não como verdade: confirme cada fato em fonte própria.
+> Usado no **assistente 1** com Deep Research ativado. Insumos de contexto do exercício 2.1: o mapa de atores (`C_mapa_atores.md`) e o relatório final (`B_relatorio_assistente_v3.md`) daquele exercício. Use-os como ponto de partida, mas não como verdade: confirme cada fato em fonte própria.
 
 ---
 
