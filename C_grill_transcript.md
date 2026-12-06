@@ -68,6 +68,8 @@ Vamos montar o blueprint como uma árvore de decisões. A raiz é o **escopo das
 
 A etapa de recurso e pagamento fica fora como coluna. F10 e F15 podem aparecer citados dentro do Desfecho.
 
+> **Nota editorial (acrescentada depois da sessão, fora do diálogo):** a partir daqui, "etapa 7" significa **Transbordo ao 158**, criada na Q2. A antiga etapa 7 do v3 ("Recurso/pagamento") foi **excluída** na Q1 e não volta a ser usada como etapa. A correspondência completa está na seção 0 do `C_blueprint_asis.md`.
+
 ---
 
 ## Rodada 2 — Evidências físicas

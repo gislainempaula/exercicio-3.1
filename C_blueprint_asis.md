@@ -12,6 +12,22 @@
 > - **⚠** marca os fail points críticos (Q12).
 > - **(lacuna)** marca o que a pesquisa não confirmou.
 
+## 0. Numeração das etapas: correspondência com o v3
+
+O blueprint **renumera** as etapas da Seção 6 do `B_relatorio_assistente_v3.md`, conforme as decisões da Rodada 1 do transcript. **A "etapa 7" do v3 e a "etapa 7" do blueprint são etapas diferentes.**
+
+| Etapa no v3 (Seção 6) | Etapa no blueprint | Decisão |
+|---|---|---|
+| 0. Desligamento / login | 0. Desligamento e busca do número (a tentativa no app/gov.br fica dentro dela) | Q1 (B) + Q2 (C) |
+| 1. Liga 0800 | 1. Liga para o 0800 | Q1 |
+| 2. DTMF + CPF | 2. Menu DTMF + CPF | Q1 |
+| 3. Info automática | 3. Informação automática | Q1 |
+| 4. Fila | 4. Fila | Q1 |
+| 5. Atendente N1/N2 | 5. Atendente N1/N2 | Q1 |
+| 6. Desfecho (6a–6d) | 6. Desfecho (resolvido, migração para app/SINE/agência, recontato) | Q2 (C) |
+| 6b. Encaminhado ao 158 (dentro do desfecho no v3) | **7. Transbordo ao 158 ("jogo de empurra")**, etapa nova e própria | Q2 (C) |
+| **7. Recurso / pagamento** | **Excluída como etapa.** Fica fora do escopo da ligação; F10 e F15 aparecem só como consequência pós-ligação na etapa 6 | Q1 (B) |
+
 ## 1. Blueprint
 
 | Camada \ Etapa | 0. Desligamento e busca do número | 1. Liga para o 0800 | 2. Menu DTMF + CPF | 3. Informação automática | 4. Fila | 5. Atendente N1/N2 | 6. Desfecho | 7. Transbordo ao 158 ("jogo de empurra") |
