@@ -25,9 +25,6 @@
 ### Parte D — Diagrama
 - [D_diagrama_asis.md](D_diagrama_asis.md) — diagrama da jornada a partir dos itens da Parte C (Mermaid)
 
-### Material de apoio (fora da rubrica)
-- [apoio/](apoio/) — prompt de pesquisa gerado na Parte A e insumos do exercício 2.1 (mapa de atores e relatório final)
-
 ---
 
 ## Configuração do autograder
